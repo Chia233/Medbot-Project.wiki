@@ -6,7 +6,7 @@ JS/bootstrap/handlebars > Fetch API(HTTP/JSON) > Apache/mod_wsgi > Flask > ML st
 
 Note: KNN is the default algorithm returned to the front-end for display, you can un-comment and use the DT model if you wish.
 
-![uncomment desc](https://imgur.com/PLI6hhn)
+![uncomment desc](https://i.imgur.com/cPbH67q.png)
 
 ## Environment Setup
 Please refer to [this](https://medium.com/@madumalt/flask-app-deployment-in-windows-apache-server-mod-wsgi-82e1cfeeb2ed) article for more information.
