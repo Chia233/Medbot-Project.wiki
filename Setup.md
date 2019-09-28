@@ -5,7 +5,7 @@ Medbot Project implements the following product stack:
 JS/bootstrap/handlebars > Fetch API(HTTP/JSON) > Apache/mod_wsgi > Flask > ML stack(joblib/pandas using DT/KNN) > HTTP/JSON > HTML
 
 
-Note: KNN is the default algorithm returned to the front-end for display, you can un-comment and use the DT model if you wish.
+Note: KNN is the default algorithm returned to the front-end for display, you can un-comment and use the DT model if you wish(under doMedbot.py).
 
 ![uncomment desc](https://i.imgur.com/PLI6hhn.png)
 
