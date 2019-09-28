@@ -18,7 +18,7 @@ You will need to be running a local copy of Apache service and change the relati
 
 You will need the following packages in order to run the env. I'll be using pip as the package manager in this case.
 
-Run the following command in the console of your choice:
+Run the following commands in the console of your choice:
 
 `pip install mod-wsgi`
 
@@ -56,7 +56,7 @@ Copy those lines into httpd.conf
 
 ### web.wsgi
 
-Navigate to the root and edit web.wsgi to your relative file path like e.g "C:/Apache24/htdocs/Intel UI Project/".
+Navigate to the root and edit web.wsgi to your relative file path like e.g "C:/Apache24/htdocs/MyProject/".
 
 ![web wsgi desc](https://i.imgur.com/aD3SIGA.png) 
 
