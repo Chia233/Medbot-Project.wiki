@@ -18,9 +18,17 @@ You will need to be running a local copy of Apache service and change the relati
 
 You will need the following packages in order to run the env. I'll be using pip as the package manager in this case.
 
-Run the following command:
+Run the following command in the console of your choice:
 
 `pip install mod-wsgi`
+
+`pip install pandas`
+
+`pip install requests`
+
+`pip install joblib`
+
+`pip install flask`
 
 Note: The documentation author above has made a mistake in the package name as the correct file repository can only be accessed using "mod-wsgi" (dash "-" instead of underscore "_")
 
