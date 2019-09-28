@@ -1,4 +1,5 @@
 ## Product Stack
+
 Medbot Project implements the following product stack:
 
 JS/bootstrap/handlebars > Fetch API(HTTP/JSON) > Apache/mod_wsgi > Flask > ML stack(joblib/pandas using DT/KNN) > HTTP/JSON > HTML
