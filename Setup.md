@@ -68,6 +68,12 @@ Once done, simply cd to the project directory using the console of your choice a
 
 `flask run`
 
+Finally, access the webpage via:
+
+`<name:port>/main`
+
+This will serve Medbot.html under templates.
+
 ## Project Sample Images
 
 ![medbot1 sample desc](https://i.imgur.com/3LgwAPd.png)
